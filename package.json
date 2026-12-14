@@ -92,20 +92,20 @@
     "package": "vsce package --no-dependencies"
   },
   "dependencies": {
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.58.2",
     "@types/node": "^20.10.0",
     "@types/vscode": "^1.85.0",
     "@types/ws": "^8.5.10",
-    "@typescript-eslint/eslint-plugin": "^6.13.0",
-    "@typescript-eslint/parser": "^6.13.0",
-    "@vscode/vsce": "^2.22.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.27.2",
-    "eslint": "^8.54.0",
+    "eslint": "^10.17.0",
     "fast-check": "^4.6.0",
     "typescript": "^5.3.0",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   }
 }
